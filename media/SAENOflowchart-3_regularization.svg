@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="374.6048"
+   height="471.15506"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.2 r9819"
+   sodipodi:docname="SAENOflowchart-3_regularization.svg"
+   inkscape:export-filename="D:\Dropbox\Public\Pubs\Software Documentation\SAENOflowchart-3_regularization.png"
+   inkscape:export-xdpi="119.88634"
+   inkscape:export-ydpi="119.88634">
+  <defs
+     id="defs4">
+    <linearGradient
+       id="g53-7"
+       x1="35.700275"
+       y1="-19.607691"
+       x2="35.700275"
+       y2="71.428017"
+       gradientTransform="scale(1.4005493,0.71400555)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop696-7" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop698-9" />
+    </linearGradient>
+    <linearGradient
+       id="g51-7"
+       x1="35.700275"
+       y1="-19.607691"
+       x2="35.700275"
+       y2="71.428017"
+       gradientTransform="scale(1.4005493,0.71400555)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop654-4" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop656-2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#g5-5"
+       id="linearGradient4178-8"
+       x1="70.216675"
+       y1="-34.575066"
+       x2="68.85273"
+       y2="129.21194"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(1.0238129,0.976741)"
+       y2="126.44089"
+       x2="62.755608"
+       y1="-32.889988"
+       x1="62.755608"
+       id="g5-5">
+      <stop
+         id="stop116-2"
+         offset="0%"
+         stop-color="white" />
+      <stop
+         id="stop118-7"
+         offset="100%"
+         stop-color="#d1d1d1" />
+    </linearGradient>
+    <linearGradient
+       id="g35-1"
+       x1="38.287895"
+       y1="-21.542383"
+       x2="38.287895"
+       y2="75.330597"
+       gradientTransform="scale(2.1677871,0.46129992)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop475-1" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop477-3" />
+    </linearGradient>
+    <linearGradient
+       id="g33-3"
+       x1="35.446686"
+       y1="-20.100611"
+       x2="35.446686"
+       y2="69.682114"
+       gradientTransform="scale(2.144065,0.46640376)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop450-3" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop452-4" />
+    </linearGradient>
+    <linearGradient
+       id="g22-9"
+       x1="35.753403"
+       y1="-20.151054"
+       x2="35.753403"
+       y2="70.465324"
+       gradientTransform="scale(2.0277791,0.49315036)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop318-2" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop320-7" />
+    </linearGradient>
+    <linearGradient
+       id="g20-6"
+       x1="36.62051"
+       y1="-20.620487"
+       x2="36.62051"
+       y2="72.139389"
+       gradientTransform="scale(2.0685129,0.48343909)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop285-1" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop287-8" />
+    </linearGradient>
+    <linearGradient
+       id="g19-8"
+       x1="34.045616"
+       y1="-19.238436"
+       x2="34.045616"
+       y2="67.150719"
+       gradientTransform="scale(1.9606049,0.51004667)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop264-5" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop266-7" />
+    </linearGradient>
+    <linearGradient
+       id="g4-1"
+       x1="40.077461"
+       y1="-22.484585"
+       x2="40.077461"
+       y2="78.834839"
+       gradientTransform="scale(2.2206996,0.45030854)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop95-7" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop97-1" />
+    </linearGradient>
+    <linearGradient
+       id="g3-4"
+       x1="38.068367"
+       y1="-21.49094"
+       x2="38.068367"
+       y2="74.799637"
+       gradientTransform="scale(2.2328249,0.44786314)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop74-5" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop76-5" />
+    </linearGradient>
+    <linearGradient
+       id="g2-8"
+       x1="28.029629"
+       y1="-16.154781"
+       x2="28.029629"
+       y2="55.254032"
+       gradientTransform="scale(1.8730181,0.53389768)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop53-8" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop55-2" />
+    </linearGradient>
+    <linearGradient
+       id="g1-0"
+       x1="28.485424"
+       y1="-16.35705"
+       x2="28.485424"
+       y2="56.212959"
+       gradientTransform="scale(1.8430479,0.54257951)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop32-9" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop34-4" />
+    </linearGradient>
+    <linearGradient
+       id="g0-1"
+       x1="61.525299"
+       y1="-32.303783"
+       x2="61.525299"
+       y2="123.83117"
+       gradientTransform="scale(1.0767928,0.92868376)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="white"
+         offset="0%"
+         id="stop11-7" />
+      <stop
+         stop-color="#d1d1d1"
+         offset="100%"
+         id="stop13-4" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.225"
+     inkscape:cx="121.42857"
+     inkscape:cy="220"
+     inkscape:document-units="cm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     units="cm"
+     inkscape:window-width="1920"
+     inkscape:window-height="1125"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0">
+    <inkscape:grid
+       type="xygrid"
+       id="grid2985"
+       empspacing="5"
+       visible="true"
+       enabled="true"
+       snapvisiblegridlinesonly="true"
+       units="cm"
+       spacingx="0.5cm"
+       spacingy="0.5cm" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(41.456041,-692.13463)">
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,102.40089,803.53779)"
+       id="g6-0">
+      <defs
+         id="defs8-2">
+        <linearGradient
+           id="linearGradient3367"
+           x1="61.525299"
+           y1="-32.303783"
+           x2="61.525299"
+           y2="123.83117"
+           gradientTransform="scale(1.0767928,0.92868376)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3369" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3371" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g15-8">
+        <polygon
+           points="0,57 66.25,0 132.5,57 66.25,114 "
+           id="polygon17-6"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <polygon
+         points="0,57 66.25,0 132.5,57 66.25,114 "
+         style="fill:url(#g0-1);stroke:#333333;stroke-width:2.88030839"
+         id="polygon19-0" />
+      <g
+         transform="translate(0,62)"
+         id="g21-2">
+        <text
+           x="66.25"
+           style="text-anchor:middle"
+           y="-2"
+           id="text23-4">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan25-8"
+             style="font-size:12px;fill:#000000;font-family:Arial">BOXMESH</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,112.64285,741.21779)"
+       id="g27-6">
+      <defs
+         id="defs29-5">
+        <linearGradient
+           id="linearGradient3381"
+           x1="28.485424"
+           y1="-16.35705"
+           x2="28.485424"
+           y2="56.212959"
+           gradientTransform="scale(1.8430479,0.54257951)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3383" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3385" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g36-0">
+        <rect
+           width="105"
+           height="29.5"
+           id="rect38-9"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="105"
+         height="29.5"
+         style="fill:url(#g1-0);stroke:#333333;stroke-width:2.88030839"
+         id="rect40-0"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,19.75)"
+         id="g42-0">
+        <text
+           x="52.5"
+           style="text-anchor:middle"
+           y="-2"
+           id="text44-6">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan46-1"
+             style="font-size:12px;fill:#000000;font-family:Arial">loadParameters</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,114.03159,775.58979)"
+       id="g48-3">
+      <defs
+         id="defs50-8">
+        <linearGradient
+           id="linearGradient3395"
+           x1="28.029629"
+           y1="-16.154781"
+           x2="28.029629"
+           y2="55.254032"
+           gradientTransform="scale(1.8730181,0.53389768)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3397" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3399" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g57-9">
+        <rect
+           width="105"
+           height="28.5"
+           id="rect59-3"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="105"
+         height="28.5"
+         style="fill:url(#g2-8);stroke:#333333;stroke-width:2.88030839"
+         id="rect61-4"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,19.25)"
+         id="g63-4">
+        <text
+           x="52.5"
+           style="text-anchor:middle"
+           y="-2"
+           id="text65-6">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan67-0"
+             style="font-size:12px;fill:#000000;font-family:Arial">buildBeams</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,-29.355854,858.21979)"
+       id="g69-6">
+      <defs
+         id="defs71-6">
+        <linearGradient
+           id="linearGradient3409"
+           x1="38.068367"
+           y1="-21.49094"
+           x2="38.068367"
+           y2="74.799637"
+           gradientTransform="scale(2.2328249,0.44786314)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3411" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3413" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g78-1">
+        <rect
+           width="170"
+           height="32.5"
+           id="rect80-8"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="170"
+         height="32.5"
+         style="fill:url(#g3-4);stroke:#333333;stroke-width:2.88030839"
+         id="rect82-4"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,21.25)"
+         id="g84-9">
+        <text
+           x="85"
+           style="text-anchor:middle"
+           y="-2"
+           id="text86-6">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan88-3"
+             style="font-size:12px;fill:#000000;font-family:Arial">makeBoxmesh</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,206.73,856.83079)"
+       id="g90-7">
+      <defs
+         id="defs92-8">
+        <linearGradient
+           id="linearGradient3423"
+           x1="40.077461"
+           y1="-22.484585"
+           x2="40.077461"
+           y2="78.834839"
+           gradientTransform="scale(2.2206996,0.45030854)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3425" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3427" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g99-8">
+        <rect
+           width="178"
+           height="34.5"
+           id="rect101-2"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="178"
+         height="34.5"
+         style="fill:url(#g4-1);stroke:#333333;stroke-width:2.88030839"
+         id="rect103-9"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,22.25)"
+         id="g105-1">
+        <text
+           x="89"
+           style="text-anchor:middle"
+           y="-2"
+           id="text107-3">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan109-5"
+             style="font-size:12px;fill:#000000;font-family:Arial">loadMesh</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,148.4029,761.70179)"
+       id="g132-3">
+      <path
+         d="m 0,0 0,5 q 0,5 0,5 l 0,0 q 0,0 0,0 l 0,10"
+         id="path134-6"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,150.48602,795.37879)"
+       id="g136-1">
+      <path
+         d="M 0,0 0,2.9375 Q 0,5.875 0,5.875 l 0,0 q 0,0 0,0 l 0,5.875"
+         id="path138-5"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,102.40089,843.11679)"
+       id="g140-4">
+      <path
+         d="m 0,0 -94.75,0 q -10,0 -10,10 l 0,11.75"
+         id="path142-2"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+      <g
+         transform="translate(-53.25,0)"
+         id="g144-0">
+        <rect
+           x="-15.5"
+           y="-9"
+           width="31"
+           height="14"
+           id="rect146-9"
+           style="fill:#ffffff" />
+        <text
+           x="0"
+           style="text-anchor:middle"
+           y="2"
+           id="text148-7">
+          <tspan
+             font-size="12px"
+             id="tspan150-3"
+             style="font-size:12px;fill:#000000;font-family:Arial">true</tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,194.40493,843.11679)"
+       id="g152-7">
+      <path
+         d="m 0,0 96.75,0 q 10,0 10,10 l 0,9.75"
+         id="path154-2"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+      <g
+         transform="translate(53.25,0)"
+         id="g156-6">
+        <rect
+           x="-18.5"
+           y="-9"
+           width="37"
+           height="14"
+           id="rect158-0"
+           style="fill:#ffffff" />
+        <text
+           x="0"
+           style="text-anchor:middle"
+           y="2"
+           id="text160-1">
+          <tspan
+             font-size="12px"
+             id="tspan162-6"
+             style="font-size:12px;fill:#000000;font-family:Arial">false</tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,29.665606,880.78679)"
+       id="g164-5">
+      <path
+         d="m 0,0 0,9.875 q 0,9.875 9.875,9.875 l 150.25,0 q 9.875,0 9.875,10 l 0,9.75"
+         id="path166-7"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,268.52894,880.78679)"
+       id="g168-5">
+      <path
+         d="m 0,0 0,9.875 q 0,9.875 -9.875,9.875 l -154.25,0 q -9.875,0 -9.875,10 l 0,9.75"
+         id="path170-4"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,-36.465254,944.00927)"
+       id="g259-8">
+      <defs
+         id="defs261-3">
+        <linearGradient
+           id="linearGradient3517"
+           x1="34.045616"
+           y1="-19.238436"
+           x2="34.045616"
+           y2="67.150719"
+           gradientTransform="scale(1.9606049,0.51004667)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3519" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3521" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g268-5">
+        <rect
+           width="133.5"
+           height="33.25"
+           id="rect270-1"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="133.5"
+         height="33.25"
+         style="fill:url(#g19-8);stroke:#333333;stroke-width:2.88030839"
+         id="rect272-2"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,21.625)"
+         id="g274-0">
+        <text
+           x="66.75"
+           style="text-anchor:middle"
+           y="-2"
+           id="text276-1">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan278-6"
+             style="font-size:12px;fill:#000000;font-family:Arial">loadStacks</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,208.6474,997.25827)"
+       id="g280-4">
+      <defs
+         id="defs282-0">
+        <linearGradient
+           id="linearGradient3531"
+           x1="36.62051"
+           y1="-20.620487"
+           x2="36.62051"
+           y2="72.139389"
+           gradientTransform="scale(2.0685129,0.48343909)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3533" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3535" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g289-6">
+        <rect
+           width="151.5"
+           height="33.875"
+           id="rect291-1"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="151.5"
+         height="33.875"
+         style="fill:url(#g20-6);stroke:#333333;stroke-width:2.88030839"
+         id="rect293-8"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,21.9375)"
+         id="g295-9">
+        <text
+           x="75.75"
+           style="text-anchor:middle"
+           y="-2"
+           id="text297-8">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan299-4"
+             style="font-size:12px;fill:#000000;font-family:Arial">loadDefromations</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,-40.457884,997.30227)"
+       id="g313-0">
+      <defs
+         id="defs315-8">
+        <linearGradient
+           id="linearGradient3551"
+           x1="35.753403"
+           y1="-20.151054"
+           x2="35.753403"
+           y2="70.465324"
+           gradientTransform="scale(2.0277791,0.49315036)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3553" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3555" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g322-7">
+        <rect
+           width="145"
+           height="33.75"
+           id="rect324-7"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="145"
+         height="33.75"
+         style="fill:url(#g22-9);stroke:#333333;stroke-width:2.88030839"
+         id="rect326-8"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,21.875)"
+         id="g328-3">
+        <text
+           x="72.5"
+           style="text-anchor:middle"
+           y="-2"
+           id="text330-8">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan332-3"
+             style="font-size:12px;fill:#000000;font-family:Arial">extractDeformations</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,9.8839458,967.09727)"
+       id="g334-7">
+      <path
+         d="m 0,0 0,11.75 q 0,10 0,10 l 0,0 q 0,0 0,0 L 0,43.5"
+         id="path336-1"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,149.09728,727.85179)"
+       id="g338-0">
+      <path
+         d="M 0,0 0,4.8125 Q 0,9.625 0,9.625 l 0,0 q 0,0 0,0 l 0,9.625"
+         id="path340-7"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,261.24593,1020.7803)"
+       id="g400-7">
+      <path
+         d="m 0,0 0,7.265625 q 0,7.265625 -7.265625,7.265625 l -154.468745,0 q -7.26563,0 -7.26563,10 l 0,4.53125"
+         id="path402-4"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,9.8839458,1020.7373)"
+       id="g404-3">
+      <path
+         d="m 0,0 0,7.28125 q 0,7.28125 7.28125,7.28125 l 178.4375,0 q 7.28125,0 7.28125,10 l 0,4.5625"
+         id="path406-8"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,91.764916,1087.7333)"
+       id="g445-8">
+      <defs
+         id="defs447-1">
+        <linearGradient
+           id="linearGradient3613"
+           x1="35.446686"
+           y1="-20.100611"
+           x2="35.446686"
+           y2="69.682114"
+           gradientTransform="scale(2.144065,0.46640376)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3615" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3617" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g454-9">
+        <rect
+           width="152"
+           height="31.5"
+           id="rect456-8"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="152"
+         height="31.5"
+         style="fill:url(#g33-3);stroke:#333333;stroke-width:2.88030839"
+         id="rect458-9"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,20.75)"
+         id="g460-7">
+        <text
+           x="76"
+           style="text-anchor:middle"
+           y="-2"
+           id="text462-2">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan464-2"
+             style="font-size:12px;fill:#000000;font-family:Arial">saveResults</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,144.53704,1109.6063)"
+       id="g466-8">
+      <path
+         d="m 0,0 0,5.8125 q 0,5.8125 0,5.8125 l 0,0 q 0,0 0,0 L 0,23.25"
+         id="path468-2"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,87.598696,1041.8183)"
+       id="g470-8">
+      <defs
+         id="defs472-9">
+        <linearGradient
+           id="linearGradient3629"
+           x1="38.287895"
+           y1="-21.542383"
+           x2="38.287895"
+           y2="75.330597"
+           gradientTransform="scale(2.1677871,0.46129992)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3631" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3633" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g479-0">
+        <rect
+           width="166"
+           height="33.75"
+           id="rect481-7"
+           x="0"
+           y="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <rect
+         width="166"
+         height="33.75"
+         style="fill:url(#g35-1);stroke:#333333;stroke-width:2.88030839"
+         id="rect483-8"
+         x="0"
+         y="0" />
+      <g
+         transform="translate(0,21.875)"
+         id="g485-1">
+        <text
+           x="83"
+           style="text-anchor:middle"
+           y="-2"
+           id="text487-5">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan489-8"
+             style="font-size:12px;fill:#000000;font-family:Arial">regularizeDeformations</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,145.23141,1065.2533)"
+       id="g503-6">
+      <path
+         d="m 0,0 0,8.09375 q 0,8.09375 0,8.09375 l 0,0 q 0,0 0,0 L 0,32.375"
+         id="path505-1"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+    </g>
+    <g
+       id="g609-2"
+       transform="matrix(0.6943701,0,0,0.6943701,102.23518,911.11326)">
+      <polygon
+         style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6"
+         id="polygon611-4"
+         points="140,65 70,130 0,65 70,0 " />
+    </g>
+    <polygon
+       id="polygon613-2"
+       style="fill:url(#linearGradient4178-8);fill-opacity:1;stroke:#333333;stroke-width:2.88030839"
+       points="140,65 70,130 0,65 70,0 "
+       transform="matrix(0.6943701,0,0,0.6943701,99.457696,908.33526)" />
+    <g
+       id="g615-5"
+       transform="matrix(0.6943701,0,0,0.6943701,99.457696,951.38627)">
+      <text
+         id="text617-8"
+         y="-2"
+         style="text-anchor:middle"
+         x="70">
+        <tspan
+           style="font-size:12px;fill:#000000;font-family:Arial"
+           id="tspan619-6"
+           font-size="12"
+           xml:space="preserve">FIBERPATTERN-</tspan>      </text>
+      <text
+         id="text621-2"
+         y="12.8"
+         style="text-anchor:middle"
+         x="70">
+        <tspan
+           style="font-size:12px;fill:#000000;font-family:Arial"
+           id="tspan623-6"
+           font-size="12"
+           xml:space="preserve">MATCHING</tspan>      </text>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,99.457696,953.47027)"
+       id="g625-5">
+      <path
+         d="m 0,0 -21.125,0 q -10,0 -10,0 l 0,0 q 0,0 0,0 L -62.25,0"
+         id="path627-3"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
+      <g
+         transform="translate(-26.125,0)"
+         id="g629-9">
+        <rect
+           x="-15.5"
+           y="-9"
+           width="31"
+           height="14"
+           id="rect631-2"
+           style="fill:#ffffff" />
+        <text
+           x="0"
+           style="text-anchor:middle"
+           y="2"
+           id="text633-4">
+          <tspan
+             font-size="12px"
+             id="tspan635-6"
+             style="font-size:12px;fill:#000000;font-family:Arial">true</tspan>
+        </text>
+      </g>
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-dasharray:22.99999985, 0"
+       inkscape:connector-curvature="0"
+       id="path639-1"
+       d="m 261.24593,997.25827 0,-36.845 q 0,-6.943 -6.9437,-6.943 l -57.63273,0" />
+    <g
+       id="g641-8"
+       transform="matrix(0.6943701,0,0,0.6943701,238.41019,954.76227)">
+      <rect
+         style="fill:#ffffff"
+         id="rect643-2"
+         height="14"
+         width="37"
+         y="-9"
+         x="-18.5" />
+      <text
+         id="text645-1"
+         y="2"
+         style="text-anchor:middle"
+         x="0">
+        <tspan
+           style="font-size:12px;fill:#000000;font-family:Arial"
+           id="tspan647-1"
+           font-size="12px">false</tspan>
+      </text>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,113.6844,693.13279)"
+       id="g649-9">
+      <defs
+         id="defs651-7">
+        <linearGradient
+           id="linearGradient3664"
+           x1="35.700275"
+           y1="-19.607691"
+           x2="35.700275"
+           y2="71.428017"
+           gradientTransform="scale(1.4005493,0.71400555)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3666" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3668" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g658-6">
+        <path
+           d="M 25,0 75,0 Q 85.355339,0 92.67767,7.3223305 100,14.644661 100,25 100,35.355339 92.67767,42.67767 85.355339,50 75,50 L 25,50 Q 14.644661,50 7.3223305,42.67767 0,35.355339 0,25 0,14.644661 7.3223305,7.3223305 14.644661,0 25,0 z"
+           id="path660-2"
+           inkscape:connector-curvature="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <path
+         d="M 25,0 75,0 Q 85.355339,0 92.67767,7.3223305 100,14.644661 100,25 100,35.355339 92.67767,42.67767 85.355339,50 75,50 L 25,50 Q 14.644661,50 7.3223305,42.67767 0,35.355339 0,25 0,14.644661 7.3223305,7.3223305 14.644661,0 25,0 z"
+         style="fill:url(#g51-7);stroke:#333333;stroke-width:2.88030839"
+         id="path662-9"
+         inkscape:connector-curvature="0" />
+      <g
+         transform="translate(0,30)"
+         id="g664-5">
+        <text
+           x="50"
+           style="text-anchor:middle"
+           y="-2"
+           id="text666-2">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan668-0"
+             style="font-size:36.00385284px;fill:#000000;font-family:Arial">start</tspan>        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.6943701,0,0,0.6943701,109.12417,1125.7503)"
+       id="g691-0">
+      <defs
+         id="defs693-3">
+        <linearGradient
+           id="linearGradient3678"
+           x1="35.700275"
+           y1="-19.607691"
+           x2="35.700275"
+           y2="71.428017"
+           gradientTransform="scale(1.4005493,0.71400555)"
+           gradientUnits="userSpaceOnUse">
+          <stop
+             stop-color="white"
+             offset="0%"
+             id="stop3680" />
+          <stop
+             stop-color="#d1d1d1"
+             offset="100%"
+             id="stop3682" />
+        </linearGradient>
+      </defs>
+      <g
+         transform="translate(4,4)"
+         id="g700-9">
+        <path
+           d="M 25,0 75,0 Q 85.355339,0 92.67767,7.3223305 100,14.644661 100,25 100,35.355339 92.67767,42.67767 85.355339,50 75,50 L 25,50 Q 14.644661,50 7.3223305,42.67767 0,35.355339 0,25 0,14.644661 7.3223305,7.3223305 14.644661,0 25,0 z"
+           id="path702-1"
+           inkscape:connector-curvature="0"
+           style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
+      </g>
+      <path
+         d="M 25,0 75,0 Q 85.355339,0 92.67767,7.3223305 100,14.644661 100,25 100,35.355339 92.67767,42.67767 85.355339,50 75,50 L 25,50 Q 14.644661,50 7.3223305,42.67767 0,35.355339 0,25 0,14.644661 7.3223305,7.3223305 14.644661,0 25,0 z"
+         style="fill:url(#g53-7);stroke:#333333;stroke-width:2.88030839"
+         id="path704-8"
+         inkscape:connector-curvature="0" />
+      <g
+         transform="translate(0,30)"
+         id="g706-1">
+        <text
+           x="50"
+           style="text-anchor:middle"
+           y="-2"
+           id="text708-9">
+          <tspan
+             xml:space="preserve"
+             font-size="12"
+             id="tspan710-5"
+             style="font-size:12px;fill:#000000;font-family:Arial">end</tspan>        </text>
+      </g>
+    </g>
+  </g>
+</svg>
