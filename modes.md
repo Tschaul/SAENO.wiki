@@ -1,1 +1,37 @@
+# Modes in General
+
+The `MODE` parameter sets work flow of SAENO and therefore in which sequence the individual [Modules](./Module) are run. The choice of the `MODE` paremeter depends on your use case.
+
+- in `regularization` mode, SAENO performs unconstrained force reconstruction. The input can either be a pair of image stacks, from which SAENO extracts the local displacement field, or you can give SAENO also a set of diplacements directly
+
+- in `relaxation` mode, SAENO minimizes the strain energy under the constraint of a given boundary condition
+
+- in `computation` mode, SAENO computes mechanical observables (such as forces, stress and local stiffness) from a given deformation field, without prior regularization
+
+- in `none` mode, SAENO does only reconstruct the local displacement field from a stack of images (as in `regularization` mode), but does not compute anything fruther
+
+In the follwing the modes are explained in more detail.
+
+# "regularization"
+
+SAENO starts by executing the modules [loadParameters](./Introduction) and [buildBeams](./buildBeams) in order to initialize its parameters and prepare the material model.
+
+If you chose the `regularization` mode, you have to set two more parameter to fully define the work flow of SAENO.
+
+- the `BOXMESH` parameter is either "1" for true, or "0" for false. If set to "1" SAENO will generate a regulrat cubic tetrahedral mesh by running the [makeBoxmesh](./makeBoxmesh) [Module](./Module). If `BOXMESH` is set ot "0" SAENO will instead load a tetrahedral mesh by running [loadMesh](./loadMesh).
+
+- the `FIBERPATTERNMATCHIN` parameter is also either "1" or "0". If set to "1" SAENO will load in two image stacks and run a stage drift correction by running [loadStacks](./loadStacks). Then it will extract the local displacement for every node of the mesh that is inside the stacks by running the module [extractDeformations](./extractDeformations). If `FIBERPATTERNMATCHIN` is set to "0" SAENO will instead load in a set of nodal displacements by running [loadDeformations](./loadDeformations)
+
+After loading a tretrahedral mesh as well as a set of nodal displacements SAENO executes the unconstrained force reconstruction which is contained in the [regularizeDeformations](./regularizeDeformations) module. Finally it goes on the save the results to disk ([saveResults](./saveResults))
+
+The following flow chart illustrates the work flow just described
+
 [[/media/SAENOflowchart-3_regularization.png]]
+
+# "relaxation"
+
+[[/media/SAENOflowchart-3_relaxation.png]]
+
+# "Computation"
+
+# "None"

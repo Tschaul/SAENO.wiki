@@ -8,12 +8,15 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="450"
-   height="650"
+   width="365.46121"
+   height="382.82031"
    id="svg2"
    version="1.1"
    inkscape:version="0.48.2 r9819"
-   sodipodi:docname="SAENOflowchart-3_modes.svg">
+   sodipodi:docname="SAENOflowchart-3_relaxation.svg"
+   inkscape:export-filename="D:\Dropbox\Public\ForceBasedMorphing\Code\SAENO_standalone\SAENO_qt\SAENO.wiki\media\SAENOflowchart-3_relaxation.png"
+   inkscape:export-xdpi="120"
+   inkscape:export-ydpi="120">
   <metadata
      id="metadata758">
     <rdf:RDF>
@@ -827,15 +830,15 @@
      fit-margin-right="1"
      fit-margin-bottom="1"
      inkscape:zoom="1.1700007"
-     inkscape:cx="-8.6334291"
-     inkscape:cy="375.77567"
+     inkscape:cx="-56.16669"
+     inkscape:cy="159.14266"
      inkscape:window-x="-9"
      inkscape:window-y="-9"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg2"
      units="px" />
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,181.29,162.95168)"
+     transform="matrix(0.6943701,0,0,0.6943701,133.75674,112.405)"
      id="g6">
     <defs
        id="defs8">
@@ -861,12 +864,12 @@
        transform="translate(4,4)"
        id="g15">
       <polygon
-         points="0,57 66.25,0 132.5,57 66.25,114 "
+         points="66.25,114 0,57 66.25,0 132.5,57 "
          id="polygon17"
          style="fill:#a8a8a8;fill-opacity:0.6;stroke:#a8a8a8;stroke-width:0;stroke-opacity:0.6" />
     </g>
     <polygon
-       points="0,57 66.25,0 132.5,57 66.25,114 "
+       points="66.25,114 0,57 66.25,0 132.5,57 "
        style="fill:url(#g0);stroke:#333333;stroke-width:2.88030839"
        id="polygon19" />
     <g
@@ -885,7 +888,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,191.53196,100.63168)"
+     transform="matrix(0.6943701,0,0,0.6943701,143.9987,50.084996)"
      id="g27">
     <defs
        id="defs29">
@@ -941,7 +944,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,192.9207,135.00368)"
+     transform="matrix(0.6943701,0,0,0.6943701,145.38744,84.456996)"
      id="g48">
     <defs
        id="defs50">
@@ -997,7 +1000,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,49.533261,217.63368)"
+     transform="matrix(0.6943701,0,0,0.6943701,2,167.087)"
      id="g69">
     <defs
        id="defs71">
@@ -1053,7 +1056,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,285.61911,216.24468)"
+     transform="matrix(0.6943701,0,0,0.6943701,238.08585,165.698)"
      id="g90">
     <defs
        id="defs92">
@@ -1109,7 +1112,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,227.29201,121.11568)"
+     transform="matrix(0.6943701,0,0,0.6943701,179.75875,70.568996)"
      id="g132">
     <path
        d="m 0,0 0,5 q 0,5 0,5 l 0,0 q 0,0 0,0 l 0,10"
@@ -1118,7 +1121,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,229.37513,154.79268)"
+     transform="matrix(0.6943701,0,0,0.6943701,181.84187,104.246)"
      id="g136">
     <path
        d="M 0,0 0,2.9375 Q 0,5.875 0,5.875 l 0,0 q 0,0 0,0 l 0,5.875"
@@ -1127,7 +1130,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,181.29,202.53068)"
+     transform="matrix(0.6943701,0,0,0.6943701,133.75674,151.984)"
      id="g140">
     <path
        d="m 0,0 -94.75,0 q -10,0 -10,10 l 0,11.75"
@@ -1157,7 +1160,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,273.29404,202.53068)"
+     transform="matrix(0.6943701,0,0,0.6943701,225.76078,151.984)"
      id="g152">
     <path
        d="m 0,0 96.75,0 q 10,0 10,10 l 0,9.75"
@@ -1187,7 +1190,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,108.55472,240.20068)"
+     transform="matrix(0.6943701,0,0,0.6943701,61.021459,189.654)"
      id="g164">
     <path
        d="m 0,0 0,9.875 q 0,9.875 9.875,9.875 l 150.25,0 q 9.875,0 9.875,10 l 0,9.75"
@@ -1196,7 +1199,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,347.41805,240.20068)"
+     transform="matrix(0.6943701,0,0,0.6943701,299.88479,189.654)"
      id="g168">
     <path
        d="m 0,0 0,9.875 q 0,9.875 -9.875,9.875 l -154.25,0 q -9.875,0 -9.875,10 l 0,9.75"
@@ -1205,7 +1208,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,170.23643,267.107)"
+     transform="matrix(0.6943701,0,0,0.6943701,122.70317,216.56032)"
      id="g172">
     <defs
        id="defs174">
@@ -1261,7 +1264,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,169.02128,307.901)"
+     transform="matrix(0.6943701,0,0,0.6943701,121.48802,257.35432)"
      id="g193">
     <defs
        id="defs195">
@@ -1317,7 +1320,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,172.66672,349.911)"
+     transform="matrix(0.6943701,0,0,0.6943701,125.13346,299.36432)"
      id="g214">
     <defs
        id="defs216">
@@ -1373,7 +1376,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,227.52196,288.459)"
+     transform="matrix(0.6943701,0,0,0.6943701,179.9887,237.91232)"
      id="g247">
     <path
        d="m 0,0 0,7 q 0,7 0,7 l 0,0 q 0,0 0,0 l 0,14"
@@ -1382,7 +1385,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,228.21633,330.468)"
+     transform="matrix(0.6943701,0,0,0.6943701,180.68307,279.92132)"
      id="g251">
     <path
        d="m 0,0 0,7 q 0,7 0,7 l 0,0 q 0,0 0,0 l 0,14"
@@ -1391,7 +1394,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,228.21633,371.783)"
+     transform="matrix(0.6943701,0,0,0.6943701,180.68307,321.23632)"
      id="g255">
     <path
        d="m 0,0 0,8.3125 q 0,8.3125 0,8.3125 l 0,0 q 0,0 0,0 L 0,33.25"
@@ -1400,7 +1403,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,227.98639,87.26568)"
+     transform="matrix(0.6943701,0,0,0.6943701,180.45313,36.718996)"
      id="g338">
     <path
        d="M 0,0 0,4.8125 Q 0,9.625 0,9.625 l 0,0 q 0,0 0,0 l 0,9.625"
@@ -1409,7 +1412,7 @@
        style="fill:none;stroke:#000000;stroke-width:2.88030839;stroke-dasharray:33.12354586, 0" />
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,192.57351,52.546684)"
+     transform="matrix(0.6943701,0,0,0.6943701,145.04025,2)"
      id="g649">
     <defs
        id="defs651">
@@ -1461,7 +1464,7 @@
     </g>
   </g>
   <g
-     transform="matrix(0.6943701,0,0,0.6943701,192.80345,394.871)"
+     transform="matrix(0.6943701,0,0,0.6943701,145.27019,344.32432)"
      id="g733">
     <defs
        id="defs735">
