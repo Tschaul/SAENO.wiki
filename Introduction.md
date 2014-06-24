@@ -1,4 +1,4 @@
-SAENO's main goal is to provide an easy way to perform unconstrained 3-D force reconstruction in semi-affine materials. As input the algorithm either takes stacks of confocal reflection data from which it measures the local displacements on its own, or can also take a allready measured displacement fields as input. Beside the [mode](./modes.md) that i just described (which is called "regularization") SAENO can also solve boundary value problems imposed to semiaffine materials in "relaxation" mode.
+SAENO's main goal is to provide an easy way to perform unconstrained 3-D force reconstruction in semi-affine materials. As input the algorithm either takes stacks of confocal reflection data from which it measures the local displacements on its own, or can also take a allready measured displacement fields as input. Beside the [mode](./Modes) that i just described (which is called "regularization") SAENO can also solve boundary value problems imposed to semiaffine materials in "relaxation" mode.
 
 SAENO is run from the command line in the following way:
 
