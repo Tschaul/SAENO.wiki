@@ -2,9 +2,9 @@ The program looks for the files COORDS and TETS inside the DATAIN directory.
 
 | name | [type](./ConfigFile) | default | explanation |
 | ---- | ---- | ------- | ----------- |
-| DATAIN | string | *empty* | Directory containing COORDS and TETS file |
-|TETS | string | coords.dat | Name of coords file. |
-| COORDS | string | tets.dat | Name of tets file. |
+| DATAIN | string | *empty* | Directory containing COORDS and TETS file. This parameter is shared between the modules *loadMesh*, *loadBoundaryCondition* and *loadDeformation*|
+| COORDS | string | coords.dat | Name of file containing the coordinates of the nodes of the tetrahedral mesh. |
+| TETS | string | tets.dat | Name of file containing the tetrahedral elements that are build out of nodes defined in COORDS. |
 
 The COORDS file (asci format) is structured as follows: Every line describes the postion of one node. Every line has 3 entries, which are sperated by white space. The three columns are read in as the x,y and z values of the nodes in meters.
 
