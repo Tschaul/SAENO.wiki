@@ -12,7 +12,7 @@ The TETS file (asci format) is strucutred as follows: Every line describes which
 
 The following blocks show the content of the COORDS and TETS file for a mesh in the shape of an cubic box of size 1m^3 filled with 5 tetrahedra.
 
-content of COORDS:
+content of COORDS file:
 ```
   0 0 0
   0 1 0
@@ -23,7 +23,7 @@ content of COORDS:
   1 1 1
   0 1 1
 ```
-content of TETS:
+content of TETS file:
 ```
   1 2 8 3
   1 3 6 4
