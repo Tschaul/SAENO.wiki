@@ -1,4 +1,8 @@
+# Description
+
 The program generates an isotropic distribution of unit vectors representing the beam orientations inside the tretraherda of the mesh, and tablizes the potential funtion of the fibers and its derivatives.
+
+# Table of Parameters
 
 | name | [type](./ConfigFile) | default | explanation |
 | ---- | ---- | ------- | ----------- |
@@ -9,3 +13,7 @@ The program generates an isotropic distribution of unit vectors representing the
 | D_0 | float | 10000 | Buckling coefficient parameter of potential function |
 | L_S | float| 0.0 | Onset of strain stiffening parameter of potential function |
 | D_S | float |	10000 |	Strain stiffening coefficient parameter of potential function |
+
+# Console Output
+
+# F.A.Q.
