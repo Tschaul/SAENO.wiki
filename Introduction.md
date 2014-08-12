@@ -6,7 +6,7 @@ For all purposes SAENO is run from the command line in the following way:
 
 `SAENO CONFIG somedir/config.txt PARAM1 value1 PARAM2 value2 ...`
 
-For all its parameters SAENO first loads the default values, which are defined in the source code. Next it opens the [config-file](./ConfigFile) stated in the command prompt (in the example that is `somedir/config.txt`) and overwrites the stated parameters. Then it reads the parameter-value pairs that were further set in the command prompt (as `PARAM1 value1 PARAM2 value2 ...`) and again overwrites the previously set values. Taken together there are three sources of values for the parameters. The default values with lowest priority, then the config-file and finally the command prompt with highest priority.
+For all its parameters SAENO first loads the default values, which are defined in the source code. Next it opens the [config-file](./ConfigFile) stated in the command prompt (in the example that is `somedir/config.txt`) and load the stated parameters (overwriting the defaults). Then it reads the parameter-value pairs that were further set in the command prompt (as `PARAM1 value1 PARAM2 value2 ...`) and again overwrites the previously set values with the ones stated in the command prompt. Taken together there are three sources of values for the parameters. The default values with lowest priority, then the config-file and finally the command prompt with highest priority.
 
 ### Modules
 
