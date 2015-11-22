@@ -18,7 +18,8 @@ The program generates an isotropic distribution of unit vectors representing the
 
 ### Start
 ```
-BUILD BEAMS```
+BUILD BEAMS
+```
 
 ### During execution
 ```
